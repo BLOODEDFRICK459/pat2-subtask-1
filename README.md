@@ -1,57 +1,120 @@
-# pat2-subtask-1
-Research on Morse code
-Overview
-Morse code is a communication system that uses a series of dots (.) and dashes (-) to represent letters, numbers, and symbols. It was one of the first methods used to send messages electronically over long distances.
-History of Morse Code
-Morse code was developed in the 1830s and 1840s by Samuel Morse and Alfred Vail. It was created to work with the telegraph, a device that could send electrical signals through wires over long distances.
-Before Morse code, communication over long distances was slow and relied mainly on physical transportation of letters. Morse code made it possible to send messages quickly and efficiently.
-How Morse Code Works
-Each letter and number is represented by a unique combination of dots and dashes.
-Examples:
-Character
-Morse Code
-A
-.-
-B
--...
-C
--.-.
-D
--..
-E
-.
-S
-...
-O
+# Practical Assessment Task 2
+## Morse Code Research
+
+**Student Name: Makgaila LI
+
+**Student Number:0601135731086
+
+**Module:** Introduction to Technical Programming Level 3
+
 ---
-When sending messages:
-A dot represents a short signal.
-A dash represents a long signal.
-Spaces separate letters and words.
+
+# What is Morse Code?
+
+Morse Code is a communication system that uses combinations of dots (.) and dashes (-) to represent letters, numbers and punctuation marks. It allows messages to be transmitted using sound, light, radio signals or electrical pulses.
+
+Each letter has its own unique pattern of dots and dashes. For example, the letter **A** is represented as **.-**, while **B** is represented as **-...**.
+
+---
+
+# History of Morse Code
+
+Morse Code was developed during the 1830s and 1840s by Samuel Morse and Alfred Vail. It was created for the electric telegraph, allowing messages to be sent over very long distances much faster than traditional mail.
+
+For many years it became the standard method of communication for railways, ships, military services and emergency communication.
+
+---
+
+# Why Morse Code was Created
+
+Before Morse Code existed, sending messages over long distances was slow and difficult.
+
+The main reasons for creating Morse Code were:
+
+- To communicate over long distances.
+- To improve communication speed.
+- To reduce communication costs.
+- To make emergency communication easier.
+- To allow telegraph operators to send information accurately.
+
+---
+
+# How Morse Code Works
+
+Every English letter has its own Morse Code pattern made from dots and dashes.
+
 For example:
-SOS
-Plain text
-... --- ...
-SOS is an internationally recognized distress signal used in emergencies.
-Examples of Morse Code
-Word
+
+| Letter | Morse Code |
+|---------|------------|
+| A | .- |
+| B | -... |
+| C | -.-. |
+| D | -.. |
+| E | . |
+| F | ..-. |
+| G | --. |
+| H | .... |
+| I | .. |
+| J | .--- |
+| K | -.- |
+| L | .-.. |
+| M | -- |
+| N | -. |
+| O | --- |
+| P | .--. |
+| Q | --.- |
+| R | .-. |
+| S | ... |
+| T | - |
+| U | ..- |
+| V | ...- |
+| W | .-- |
+| X | -..- |
+| Y | -.-- |
+| Z | --.. |
+
+---
+
+# Example Translation
+
+English Message
+
+HELLO WORLD
+
 Morse Code
-HELLO
-.... . .-.. .-.. ---
-CODE
--.-. --- -.. .
-PAT
-.--. .- -
-SCHOOL
-... -.-. .... --- --- .-..
-Advantages of Morse Code
-Can be transmitted using sound, light, radio signals, or electrical pulses.
-Useful in emergency situations.
-Simple and reliable communication method.
-Works even when voice communication is difficult.
-Conclusion
-Morse code played an important role in the history of communication. Although modern technology has replaced it in most situations, it remains an important part of communication history and is still used in some emergency and amateur radio communications.
-References
-Britannica. Morse Code. https://www.britannica.com/topic/Morse-Code⁠�
-National Park Service. Morse Code and the Telegraph. https://www.nps.gov/articles/000/morse-code-and-the-telegraph.htm⁠�
-International Telecommunication Union. International Morse Code. https://www.itu.int/en/history/Pages/InternationalMorseCode.aspx⁠�
+.... . .-.. .-.. ---    .-- --- .-. .-.. -..
+
+---
+
+# Advantages of Morse Code
+
+- Easy to learn.
+- Reliable.
+- Works without internet.
+- Can be transmitted using light, sound or radio.
+- Useful during emergencies.
+- Still used by amateur radio operators.
+
+---
+
+# Interesting Facts
+
+- SOS (... --- ...) is one of the most recognised Morse Code signals.
+- Morse Code can be sent using flashlights, whistles or radio.
+- It is still taught to many amateur radio operators worldwide.
+
+---
+
+# Conclusion
+
+Although modern technology has replaced Morse Code in everyday communication, it remains an important part of communication history. It is still useful for emergency communication and amateur radio because it is simple, reliable and effective.
+
+---
+
+# References
+
+1. International Telecommunication Union (ITU)
+2. Encyclopaedia Britannica - Morse Code
+3. Morse Code World
+4. Samuel Morse Biography
